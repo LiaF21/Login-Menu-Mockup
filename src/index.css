@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.login-page-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  transition: background-color 0.3s ease;
+}
+
+.login-page-wrapper.antd.dark {
+  background-color: #0d1117;
+  color: #ffffff;
+}
+
+.login-page-wrapper.antd.light {
+  background-color: #f5f7fa;
+  color: #1c1b1f;
+}
+
+.login-page-wrapper.mui.dark {
+  background-color: #1c1b1f;
+  color: #ece6f0;
+}
+
+.login-page-wrapper.mui.light {
+  background-color: #fcfcfc;
+  color: #1c1b1f;
+}
+
+.login-side {
+  width: 40%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 10;
+  box-shadow: 10px 0 30px rgba(0, 0, 0, 0.1);
+}
+
+.theme-switcher-container {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dark-toggle {
+  display: flex;
+  align-items: center;
+}
+
+.login-form-container {
+  margin: auto;
+  max-width: 400px;
+  width: 100%;
+}
+
+.login-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.logo-placeholder {
+  width: 64px;
+  height: 64px;
+  background: rgba(103, 80, 164, 0.1);
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.antd .logo-placeholder {
+  background: rgba(22, 119, 255, 0.1);
+}
+
+.login-form-button {
+  height: 48px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+}
+
+.mui .login-form-button {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.carousel-side {
+  width: 60%;
+  height: 100%;
+  position: relative;
+}
+
+.carousel-slide {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.carousel-content {
+  position: absolute;
+  bottom: 10%;
+  left: 10%;
+  right: 10%;
+  color: white;
+  z-index: 5;
+}
+
+.carousel-content h1 {
+  color: white !important;
+  font-size: 48px !important;
+  margin-bottom: 16px !important;
+  text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.carousel-content span {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 18px !important;
+  line-height: 1.6;
+}
+
+
+.ant-carousel .slick-dots li button {
+  background: white !important;
+  opacity: 0.4;
+}
+
+.ant-carousel .slick-dots li.slick-active button {
+  opacity: 1;
+  width: 32px;
+}
+
+@media (max-width: 1024px) {
+  .login-side {
+    width: 100%;
+    box-shadow: none;
+  }
+  .carousel-side {
+    display: none;
+  }
+}
